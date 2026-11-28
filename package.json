@@ -1,0 +1,13 @@
+
+{
+  "name": "minecraft-testbot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mineflayer": "^4.31.0"
+  }
+}
