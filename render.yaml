@@ -1,0 +1,18 @@
+
+services:
+  - type: web
+    name: minecraft-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: SERVER_IP
+        sync: false
+      - key: SERVER_PORT
+        value: "25565"
+      - key: BOT_NAME
+        value: "TestBot"
+      - key: PORT
+        value: "10000"
