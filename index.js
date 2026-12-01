@@ -10,9 +10,9 @@ app.get('/', (req, res) => {
 });
 
 // ---------------- ENVIRONMENT CONFIGURATION ----------------
-const SERVER_IP = process.env.SERVER_IP || 'ecostaticmc.pixelforge.gg';
-const SERVER_PORT = Number(process.env.SERVER_PORT || 25565);
-const PASSWORD = process.env.BOT_PASSWORD || 'voidybhai999888';
+const SERVER_IP = process.env.SERVER_IP;
+const SERVER_PORT = Number(process.env.SERVER_PORT);
+const PASSWORD = process.env.BOT_PASSWORD;
 const BASE_BOT_NAME = process.env.BOT_NAME || 'Voidymite';
 const WEBHOOK_URL = process.env.WEBHOOK_URL || ''; // Discord Webhook URL
 
@@ -59,13 +59,12 @@ function spawnSingleBot() {
 
   const username = `${BASE_BOT_NAME}_${Math.floor(Math.random() * 9000 + 1000)}`;
 
-  const bot = mineflayer.createBot({
-    host: SERVER_IP,
-    port: SERVER_PORT,
-    username: username,
-    auth: 'offline',
-    brand: 'vanilla'
-  });
+const bot = mineflayer.createBot({
+  host: SERVER_IP,
+  port: SERVER_PORT,
+  username: username,
+  auth: 'offline'
+});
 
   activeBots.push(bot);
 
@@ -134,7 +133,7 @@ function spawnSingleBot() {
     }, MESSAGE_INTERVAL);
 
     bot.on('end', () => {
-      clearInterval(spamInterval);
+  console.log('[!] Bot disconnected');
     });
 
     bot.on('kicked', (reason) => {
