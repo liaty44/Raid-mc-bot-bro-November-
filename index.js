@@ -12,12 +12,12 @@ app.get('/', (req, res) => {
 // ---------------- ENVIRONMENT CONFIGURATION ----------------
 const SERVER_IP = process.env.SERVER_IP || '127.0.0.1';
 const SERVER_PORT = parseInt(process.env.SERVER_PORT || '25565');
-const PASSWORD = process.env.BOT_PASSWORD || 'RaidPass123';
-const BASE_BOT_NAME = process.env.BOT_NAME || 'RaidBot';
+const PASSWORD = process.env.BOT_PASSWORD || 'voidybhai999888';
+const BASE_BOT_NAME = process.env.BOT_NAME || 'Voidymite';
 const WEBHOOK_URL = process.env.WEBHOOK_URL || ''; // Discord Webhook URL
 
-const TOTAL_BOTS = 120;
-const MESSAGE_LIMIT = 400;
+const TOTAL_BOTS = 10;
+const MESSAGE_LIMIT = 250;
 const MESSAGE_INTERVAL = 3000;
 const COOLDOWN_TIME = 5 * 60 * 1000;
 
