@@ -16,8 +16,8 @@ const PASSWORD = process.env.BOT_PASSWORD;
 const BASE_BOT_NAME = process.env.BOT_NAME || 'Voidymite';
 const WEBHOOK_URL = process.env.WEBHOOK_URL || ''; // Discord Webhook URL
 
-const TOTAL_BOTS = 10;
-const MESSAGE_LIMIT = 250;
+const TOTAL_BOTS = 4;
+const MESSAGE_LIMIT = 50;
 const MESSAGE_INTERVAL = 3000;
 const COOLDOWN_TIME = 5 * 60 * 1000;
 
