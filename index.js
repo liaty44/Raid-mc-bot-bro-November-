@@ -11,7 +11,7 @@ app.get('/', (req, res) => {
 
 // ---------------- ENVIRONMENT CONFIGURATION ----------------
 const SERVER_IP = process.env.SERVER_IP || '127.0.0.1';
-const SERVER_PORT = parseInt(process.env.SERVER_PORT || '25565');
+const SERVER_PORT = Number(process.env.SERVER_PORT || 25565);
 const PASSWORD = process.env.BOT_PASSWORD || 'voidybhai999888';
 const BASE_BOT_NAME = process.env.BOT_NAME || 'Voidymite';
 const WEBHOOK_URL = process.env.WEBHOOK_URL || ''; // Discord Webhook URL
